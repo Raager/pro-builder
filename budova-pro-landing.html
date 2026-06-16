@@ -1,0 +1,1451 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>БУДОВА PRO — Преміальне будівництво в Україні</title>
+    <meta
+      name="description"
+      content="Будівельна компанія БУДОВА PRO — понад 10 років досвіду, 300+ завершених проєктів. Будівництво будинків, ремонт під ключ, комерційне будівництво."
+    />
+    <meta property="og:title" content="БУДОВА PRO — Преміальне будівництво" />
+    <meta
+      property="og:description"
+      content="Будуємо мрії. 300+ завершених проєктів, 10+ років досвіду."
+    />
+    <meta property="og:type" content="website" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "БУДОВА PRO",
+        "description": "Преміальна будівельна компанія",
+        "address": { "@type": "PostalAddress", "addressLocality": "Київ", "addressCountry": "UA" },
+        "telephone": "+380441234567"
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+      :root{
+        --c-bg:#FFFFFF;
+        --c-surface:#F4F8F4;
+        --c-surface2:#EAF2EA;
+        --c-border:#1a6b2a18;
+        --c-border2:#1a6b2a28;
+        --c-text:#12271A;
+        --c-muted:#5A7263;
+        --c-accent:#1E7C34;
+        --c-accent2:#26A044;
+        --c-white:#FFFFFF;
+        --r:14px;
+        --r-sm:8px;
+        --max:1280px;
+        --font-display:'Playfair Display',serif;
+        --font-body:'Manrope',sans-serif;
+      }
+      html{scroll-behavior:smooth;font-size:16px}
+      body{background:var(--c-bg);color:var(--c-text);font-family:var(--font-body);line-height:1.7;overflow-x:hidden}
+      img{max-width:100%;display:block}
+      a{color:inherit;text-decoration:none}
+      button{font-family:var(--font-body);cursor:pointer;border:none;background:none}
+
+      /* UTILS */
+      .container{max-width:var(--max);margin:0 auto;padding:0 2rem}
+      .accent{color:var(--c-accent)}
+      .tag{display:inline-block;font-size:.75rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--c-accent);padding:.35rem .9rem;border:1px solid var(--c-accent)33;border-radius:100px;background:var(--c-accent)0a;margin-bottom:1.5rem}
+
+      /* REVEAL */
+      .reveal{opacity:0;transform:translateY(32px);transition:opacity .7s ease,transform .7s ease}
+      .reveal.in{opacity:1;transform:none}
+      .reveal-left{opacity:0;transform:translateX(-32px);transition:opacity .7s ease,transform .7s ease}
+      .reveal-left.in{opacity:1;transform:none}
+      .reveal-right{opacity:0;transform:translateX(32px);transition:opacity .7s ease,transform .7s ease}
+      .reveal-right.in{opacity:1;transform:none}
+      .stagger > *{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}
+      .stagger.in > *:nth-child(1){opacity:1;transform:none;transition-delay:.05s}
+      .stagger.in > *:nth-child(2){opacity:1;transform:none;transition-delay:.15s}
+      .stagger.in > *:nth-child(3){opacity:1;transform:none;transition-delay:.25s}
+      .stagger.in > *:nth-child(4){opacity:1;transform:none;transition-delay:.35s}
+      .stagger.in > *:nth-child(5){opacity:1;transform:none;transition-delay:.45s}
+      .stagger.in > *:nth-child(6){opacity:1;transform:none;transition-delay:.55s}
+
+      /* BUTTONS */
+      .btn{display:inline-flex;align-items:center;gap:.6rem;padding:.9rem 2rem;border-radius:100px;font-size:.9rem;font-weight:600;letter-spacing:.02em;transition:all .3s ease;cursor:pointer}
+      .btn-primary{background:var(--c-accent);color:#FFFFFF}
+      .btn-primary:hover{background:var(--c-accent2);transform:translateY(-2px);box-shadow:0 12px 40px var(--c-accent)44}
+      .btn-ghost{border:1px solid var(--c-border2);color:var(--c-text);background:transparent}
+      .btn-ghost:hover{border-color:var(--c-accent);color:var(--c-accent);transform:translateY(-2px)}
+      .btn svg{width:18px;height:18px;flex-shrink:0;transition:transform .3s}
+      .btn:hover svg{transform:translateX(3px)}
+
+      /* NAVBAR */
+      nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:1.25rem 0;transition:all .4s ease}
+      nav.scrolled{background:#FFFFFFee;backdrop-filter:blur(20px);border-bottom:1px solid var(--c-border);padding:.85rem 0}
+      .nav-inner{display:flex;align-items:center;justify-content:space-between}
+      .nav-logo{font-family:var(--font-display);font-size:1.5rem;font-weight:700;letter-spacing:-.01em}
+      .nav-logo span{color:var(--c-accent)}
+      .nav-links{display:flex;align-items:center;gap:2.5rem}
+      .nav-links a{font-size:.85rem;font-weight:500;color:var(--c-muted);letter-spacing:.04em;transition:color .3s}
+      .nav-links a:hover{color:var(--c-text)}
+      .nav-cta{padding:.6rem 1.5rem;font-size:.85rem}
+      .hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:.5rem}
+      .hamburger span{display:block;width:24px;height:1.5px;background:var(--c-text);transition:all .3s}.mobile-menu{display:none;position:fixed;inset:0;background:#FFFFFFf8;backdrop-filter:blur(20px);z-index:99;flex-direction:column;align-items:center;justify-content:center;gap:2rem}
+      .mobile-menu.open{display:flex}
+      .mobile-menu a{font-size:1.5rem;font-weight:600;color:var(--c-text);transition:color .3s}
+      .menu-close{position:absolute;top:1.5rem;right:1.5rem;background:none;border:none;color:var(--c-text);font-size:2rem;cursor:pointer}
+
+      /* HERO */
+      .hero{min-height:100vh;display:flex;align-items:center;position:relative;overflow:hidden;padding:8rem 0 5rem}
+      .hero-bg{position:absolute;inset:0;z-index:0}
+      .hero-bg-img{width:100%;height:100%;object-fit:cover;filter:grayscale(30%) brightness(.35)}
+      .hero-gradient{position:absolute;inset:0;background:linear-gradient(135deg,#0a1f10ee 0%,#0a1f10aa 50%,#0a1f1055 100%)}
+      .hero-grid-lines{position:absolute;inset:0;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:80px 80px}
+      .hero-content{position:relative;z-index:2;max-width:720px}
+      .hero-eyebrow{display:flex;align-items:center;gap:.75rem;margin-bottom:2rem}
+      .hero-eyebrow-line{width:40px;height:1px;background:var(--c-accent)}
+      .hero-eyebrow-text{font-size:.75rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--c-accent)}
+      .hero-title{font-family:var(--font-display);font-size:clamp(2.8rem,6vw,5.5rem);font-weight:700;line-height:1.05;letter-spacing:-.02em;margin-bottom:1.5rem}
+      .hero-sub{font-size:1.1rem;color:var(--c-muted);max-width:520px;margin-bottom:3rem;line-height:1.7;font-weight:400}
+      .hero-actions{display:flex;flex-wrap:wrap;gap:1rem;margin-bottom:4rem}
+      .hero-stats{display:flex;gap:3rem;flex-wrap:wrap}
+      .stat-item{border-left:1px solid var(--c-accent)44;padding-left:1.5rem}
+      .stat-num{font-family:var(--font-display);font-size:2.2rem;font-weight:700;color:var(--c-white);line-height:1}
+      .stat-label{font-size:.8rem;color:var(--c-muted);margin-top:.3rem;letter-spacing:.05em}
+      .hero-scroll{position:absolute;bottom:2.5rem;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:.5rem;z-index:2;color:var(--c-muted);font-size:.75rem;letter-spacing:.1em}
+      .scroll-line{width:1px;height:50px;background:linear-gradient(to bottom,var(--c-accent),transparent);animation:scrollAnim 1.8s ease infinite}
+      @keyframes scrollAnim{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+      .hero-deco{position:absolute;right:8%;top:50%;transform:translateY(-50%);z-index:1;display:flex;flex-direction:column;gap:2rem;opacity:.6}
+      .deco-ring{border:1px solid var(--c-accent)33;border-radius:50%;animation:rotate 20s linear infinite}
+      .deco-ring:nth-child(1){width:280px;height:280px}
+      .deco-ring:nth-child(2){width:200px;height:200px;margin:auto;animation-direction:reverse}
+      @keyframes rotate{to{transform:rotate(360deg)}}
+
+      /* SECTION COMMON */
+      section{padding:7rem 0}
+      .section-header{text-align:center;max-width:600px;margin:0 auto 5rem}
+      .section-title{font-family:var(--font-display);font-size:clamp(2rem,4vw,3.2rem);font-weight:700;line-height:1.1;margin-bottom:1rem}
+      .section-desc{color:var(--c-muted);font-size:1rem;line-height:1.75}
+
+      /* SERVICES */
+      .services{background:var(--c-surface)}
+      .services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5px;background:var(--c-border)}
+      .service-card{background:var(--c-surface);padding:3rem 2.5rem;position:relative;overflow:hidden;transition:all .4s ease;cursor:default}
+      .service-card::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,var(--c-accent)0a,transparent);opacity:0;transition:opacity .4s}
+      .service-card:hover::before{opacity:1}
+      .service-card:hover{background:var(--c-surface2)}
+      .service-card:hover .service-num{color:var(--c-accent)44}
+      .service-num{font-family:var(--font-display);font-size:5rem;font-weight:700;color:var(--c-border);line-height:1;margin-bottom:1.5rem;transition:color .4s;user-select:none}
+      .service-icon{width:48px;height:48px;border:1px solid var(--c-border2);border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:1.5rem;transition:all .4s}
+      .service-card:hover .service-icon{border-color:var(--c-accent)55;background:var(--c-accent)0d}
+      .service-icon svg{width:22px;height:22px;stroke:var(--c-accent);fill:none;stroke-width:1.5}
+      .service-name{font-size:1.15rem;font-weight:600;margin-bottom:.75rem;line-height:1.3}
+      .service-desc{font-size:.875rem;color:var(--c-muted);line-height:1.7}
+      .service-arrow{position:absolute;bottom:2.5rem;right:2.5rem;width:36px;height:36px;border:1px solid var(--c-border2);border-radius:50%;display:flex;align-items:center;justify-content:center;transition:all .4s}
+      .service-card:hover .service-arrow{border-color:var(--c-accent);background:var(--c-accent);color:#FFFFFF}
+      .service-arrow svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2;transition:transform .3s}
+      .service-card:hover .service-arrow svg{transform:translate(2px,-2px)}
+
+      /* WHY US */
+      .why-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+      .why-visual{position:relative}
+      .why-img-main{width:100%;border-radius:var(--r);aspect-ratio:4/5;object-fit:cover;filter:brightness(.85)}
+      .why-img-badge{position:absolute;bottom:2rem;left:-2rem;background:#FFFFFF;border:1px solid var(--c-border2);border-radius:var(--r);padding:1.5rem 2rem;backdrop-filter:blur(10px)}
+      .badge-num{font-family:var(--font-display);font-size:2.5rem;font-weight:700;color:var(--c-accent);line-height:1}
+      .badge-text{font-size:.8rem;color:var(--c-muted);margin-top:.25rem}
+      .why-list{display:flex;flex-direction:column;gap:2rem}
+      .why-item{display:flex;gap:1.5rem;align-items:flex-start}
+      .why-check{flex-shrink:0;width:42px;height:42px;border-radius:10px;background:var(--c-accent)15;border:1px solid var(--c-accent)33;display:flex;align-items:center;justify-content:center;margin-top:.1rem}
+      .why-check svg{width:18px;height:18px;stroke:var(--c-accent);fill:none;stroke-width:2}
+      .why-item-title{font-size:1rem;font-weight:600;margin-bottom:.35rem}
+      .why-item-desc{font-size:.875rem;color:var(--c-muted);line-height:1.65}
+
+      /* PROJECTS */
+      .projects{background:var(--c-surface)}
+      .projects-filter{display:flex;flex-wrap:wrap;gap:.75rem;justify-content:center;margin-bottom:3rem}
+      .filter-btn{padding:.5rem 1.4rem;border-radius:100px;font-size:.8rem;font-weight:600;border:1px solid var(--c-border2);color:var(--c-muted);background:transparent;cursor:pointer;transition:all .3s}
+      .filter-btn.active,.filter-btn:hover{border-color:var(--c-accent);color:var(--c-accent);background:var(--c-accent)0d}
+      .projects-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+      .project-card{border-radius:var(--r);overflow:hidden;position:relative;group cursor:pointer;background:var(--c-surface2)}
+      .project-img-wrap{position:relative;overflow:hidden;aspect-ratio:4/3}
+      .project-img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+      .project-card:hover .project-img{transform:scale(1.06)}
+      .project-overlay{position:absolute;inset:0;background:linear-gradient(to top,var(--c-bg)cc,transparent 50%);opacity:0;transition:opacity .4s}
+      .project-card:hover .project-overlay{opacity:1}
+      .project-body{padding:1.5rem}
+      .project-cat{font-size:.72rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--c-accent);margin-bottom:.5rem}
+      .project-name{font-size:1rem;font-weight:700;margin-bottom:.75rem;line-height:1.3}
+      .project-meta{display:flex;gap:1.5rem;flex-wrap:wrap}
+      .project-meta-item{font-size:.78rem;color:var(--c-muted)}
+      .project-meta-item strong{color:var(--c-text);display:block;margin-bottom:.1rem}
+
+      /* TIMELINE */
+      .timeline-list{display:flex;flex-direction:column;gap:0;position:relative;max-width:720px;margin:0 auto}
+      .timeline-list::before{content:'';position:absolute;left:28px;top:0;bottom:0;width:1px;background:linear-gradient(to bottom,var(--c-accent),var(--c-accent)55,transparent)}
+      .timeline-item{display:flex;gap:2rem;padding-bottom:3.5rem;position:relative}
+      .timeline-item:last-child{padding-bottom:0}
+      .timeline-dot{flex-shrink:0;width:56px;height:56px;border-radius:50%;border:1px solid var(--c-border2);background:var(--c-surface);display:flex;align-items:center;justify-content:center;position:relative;z-index:1;transition:all .4s}
+      .timeline-item.active .timeline-dot,.timeline-item:hover .timeline-dot{border-color:var(--c-accent);background:var(--c-accent)15}
+      .timeline-num{font-family:var(--font-display);font-size:1.1rem;font-weight:700;color:var(--c-muted);transition:color .4s}
+      .timeline-item.active .timeline-num,.timeline-item:hover .timeline-num{color:var(--c-accent)}
+      .timeline-content{padding-top:.75rem}
+      .timeline-title{font-size:1.1rem;font-weight:700;margin-bottom:.5rem}
+      .timeline-desc{font-size:.875rem;color:var(--c-muted);line-height:1.7}
+
+      /* TESTIMONIALS */
+      .testimonials{background:var(--c-surface)}
+      .testimonials-track{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+      .testi-card{background:var(--c-surface2);border:1px solid var(--c-border);border-radius:var(--r);padding:2rem;position:relative;transition:all .4s}
+      .testi-card:hover{border-color:var(--c-border2);transform:translateY(-4px)}
+      .testi-quote{font-size:3rem;font-family:var(--font-display);line-height:1;color:var(--c-accent)44;margin-bottom:1rem}
+      .testi-text{font-size:.9rem;color:var(--c-muted);line-height:1.75;margin-bottom:1.5rem;font-style:italic}
+      .testi-rating{display:flex;gap:.2rem;margin-bottom:1.25rem}
+      .testi-star{color:var(--c-accent);font-size:.9rem}
+      .testi-author{display:flex;align-items:center;gap:.75rem;border-top:1px solid var(--c-border);padding-top:1.25rem}
+      .testi-avatar{width:44px;height:44px;border-radius:50%;object-fit:cover;background:var(--c-surface)}
+      .testi-name{font-size:.875rem;font-weight:700}
+      .testi-role{font-size:.775rem;color:var(--c-muted)}
+
+      /* FAQ */
+      .faq-list{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:.75rem}
+      .faq-item{border:1px solid var(--c-border);border-radius:var(--r-sm);overflow:hidden;transition:border-color .3s}
+      .faq-item.open{border-color:var(--c-accent)44}
+      .faq-q{width:100%;display:flex;align-items:center;justify-content:space-between;padding:1.5rem 1.75rem;background:var(--c-surface);cursor:pointer;font-size:.95rem;font-weight:600;text-align:left;color:var(--c-text);gap:1rem}.faq-icon{flex-shrink:0;width:28px;height:28px;border-radius:50%;border:1px solid var(--c-border2);display:flex;align-items:center;justify-content:center;transition:all .4s;color:var(--c-muted)}
+      .faq-item.open .faq-icon{border-color:var(--c-accent);background:var(--c-accent);color:#FFFFFF;transform:rotate(45deg)}
+      .faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease,padding .4s}
+      .faq-a-inner{padding:0 1.75rem 1.5rem;font-size:.875rem;color:var(--c-muted);line-height:1.8}
+      .faq-item.open .faq-a{max-height:200px}
+
+      /* CTA */
+      .cta-section{background:var(--c-surface);position:relative;overflow:hidden}
+      .cta-section::before{content:'';position:absolute;top:-100px;right:-100px;width:400px;height:400px;border-radius:50%;background:var(--c-accent)0c;pointer-events:none}
+      .cta-inner{display:grid;grid-template-columns:1fr 1fr;gap:6rem;align-items:center}
+      .cta-title{font-family:var(--font-display);font-size:clamp(2rem,3.5vw,3rem);font-weight:700;line-height:1.1;margin-bottom:1.25rem}
+      .cta-desc{color:var(--c-muted);font-size:.95rem;line-height:1.75}
+      .form-wrap{background:var(--c-surface2);border:1px solid var(--c-border);border-radius:var(--r);padding:2.5rem}
+      .form-title{font-size:1.1rem;font-weight:700;margin-bottom.2rem;margin-bottom:.5rem}
+      .form-sub{font-size:.825rem;color:var(--c-muted);margin-bottom:2rem}
+      .form-group{margin-bottom:1.25rem}
+      .form-label{display:block;font-size:.8rem;font-weight:600;letter-spacing:.06em;color:var(--c-muted);margin-bottom:.5rem;text-transform:uppercase}
+      .form-input{width:100%;padding:.85rem 1.1rem;background:#FFFFFF;border:1px solid var(--c-border2);border-radius:var(--r-sm);color:var(--c-text);font-size:.9rem;font-family:var(--font-body);transition:border-color .3s;outline:none}
+      .form-input:focus{border-color:var(--c-accent)88}
+      .form-input::placeholder{color:var(--c-muted)88}
+      textarea.form-input{resize:vertical;min-height:90px}
+      .form-submit{width:100%;padding:1rem;font-size:.95rem;font-weight:700;border-radius:100px;background:var(--c-accent);color:#FFFFFF;border:none;cursor:pointer;transition:all .3s;letter-spacing:.02em;margin-top:.5rem}
+      .form-submit:hover{background:var(--c-accent2);transform:translateY(-2px);box-shadow:0 12px 40px var(--c-accent)44}
+      .form-note{font-size:.75rem;color:var(--c-muted);margin-top:.75rem;text-align:center}
+
+      /* FOOTER */
+      footer{background:#F4F8F4;border-top:1px solid var(--c-border);padding:5rem 0 2.5rem}
+      .footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;margin-bottom:4rem}
+      .footer-brand{max-width:260px}
+      .footer-logo{font-family:var(--font-display);font-size:1.6rem;font-weight:700;margin-bottom:1rem}
+      .footer-about{font-size:.85rem;color:var(--c-muted);line-height:1.75;margin-bottom:1.5rem}
+      .footer-socials{display:flex;gap:.75rem}
+      .social-link{width:38px;height:38px;border:1px solid var(--c-border2);border-radius:8px;display:flex;align-items:center;justify-content:center;transition:all .3s;color:var(--c-muted)}
+      .social-link:hover{border-color:var(--c-accent);color:var(--c-accent)}
+      .social-link svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2}
+      .footer-col-title{font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--c-muted);margin-bottom:1.5rem}
+      .footer-links{display:flex;flex-direction:column;gap:.75rem}
+      .footer-links a{font-size:.875rem;color:var(--c-muted);transition:color .3s}
+      .footer-links a:hover{color:var(--c-accent)}
+      .footer-contact-item{display:flex;gap:.5rem;font-size:.875rem;color:var(--c-muted);margin-bottom:.75rem;align-items:flex-start}
+      .footer-contact-item svg{width:16px;height:16px;stroke:var(--c-accent);fill:none;stroke-width:2;flex-shrink:0;margin-top:3px}
+      .footer-bottom{border-top:1px solid var(--c-border);padding-top:2rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:gap}
+      .footer-copy{font-size:.8rem;color:var(--c-muted)}
+
+      /* RESPONSIVE */
+      @media(max-width:1024px){
+        .why-grid{grid-template-columns:1fr;gap:3rem}
+        .why-visual{max-width:500px}
+        .projects-grid{grid-template-columns:repeat(2,1fr)}
+        .cta-inner{grid-template-columns:1fr;gap:3rem}
+        .footer-grid{grid-template-columns:1fr 1fr;gap:2rem}
+        .testimonials-track{grid-template-columns:1fr 1fr}
+        .hero-deco{display:none}
+      }
+      @media(max-width:768px){
+        .nav-links,.nav-cta{display:none}
+        .hamburger{display:flex}
+        .hero{padding:6rem 0 4rem}
+        .hero-stats{gap:2rem}
+        .stat-num{font-size:1.8rem}
+        section{padding:5rem 0}
+        .projects-grid{grid-template-columns:1fr}
+        .footer-grid{grid-template-columns:1fr}
+        .testimonials-track{grid-template-columns:1fr}
+        .services-grid{grid-template-columns:1fr}
+      }
+      @media(max-width:425px){
+        .container{padding:0 1.25rem}
+        .hero-title{font-size:2.4rem}
+        .hero-actions{flex-direction:column}
+        .hero-actions .btn{justify-content:center}
+        .hero-stats{gap:1.5rem}
+        .why-img-badge{left:1rem;bottom:1rem}
+      }
+
+      /* NUMBER COUNTER */
+      .count-target{display:inline-block}
+    </style>
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav id="navbar">
+      <div class="container">
+        <div class="nav-inner">
+          <a href="#" class="nav-logo accent">БУДОВА<span>.</span>PRO</a>
+          <div class="nav-links">
+            <a href="#services">Послуги</a>
+            <a href="#projects">Проєкти</a>
+            <a href="#about">Про нас</a>
+            <a href="#process">Процес</a>
+            <a href="#faq">FAQ</a>
+          </div>
+          <a href="#cta" class="btn btn-primary nav-cta">
+            Отримати кошторис
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </a>
+          <div class="hamburger" id="hamburger" aria-label="Меню">
+            <span></span><span></span><span></span>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <button class="menu-close" id="menuClose">×</button>
+      <a href="#services" class="mobile-link">Послуги</a>
+      <a href="#projects" class="mobile-link">Проєкти</a>
+      <a href="#about" class="mobile-link">Про нас</a>
+      <a href="#process" class="mobile-link">Процес</a>
+      <a href="#faq" class="mobile-link">FAQ</a>
+      <a href="#cta" class="btn btn-primary">Отримати кошторис</a>
+    </div>
+
+    <!-- HERO -->
+    <header class="hero" id="hero">
+      <div class="hero-bg">
+        <img
+          class="hero-bg-img"
+          src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=1920&q=80&auto=format"
+          alt="Сучасна архітектура — будівля"
+          fetchpriority="high"
+        />
+        <div class="hero-gradient"></div>
+        <div class="hero-grid-lines"></div>
+      </div>
+      <div class="hero-deco" aria-hidden="true">
+        <div class="deco-ring"></div>
+        <div class="deco-ring"></div>
+      </div>
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-eyebrow reveal">
+            <div class="hero-eyebrow-line"></div>
+            <span class="hero-eyebrow-text">Преміальне будівництво</span>
+          </div>
+          <h1 class="hero-title reveal accent">
+            Будуємо<br />
+            <span class="accent" style="color: #eaf2ea">простір</span><br />
+            вашого майбутнього
+          </h1>
+          <p class="hero-sub reveal">
+            Від концепції до ключів — реалізуємо будівельні проєкти будь-якої складності. Якість,
+            терміни, прозорість.
+          </p>
+          <div class="hero-actions reveal">
+            <a href="#cta" class="btn btn-primary">
+              Отримати кошторис
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a href="#projects" class="btn btn-ghost">
+              Наші роботи
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                <circle cx="12" cy="12" r="3" />
+              </svg>
+            </a>
+          </div>
+          <div class="hero-stats stagger">
+            <div class="stat-item">
+              <div class="stat-num"><span class="count-target" data-target="10">0</span>+</div>
+              <div class="stat-label">Років досвіду</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num"><span class="count-target" data-target="300">0</span>+</div>
+              <div class="stat-label">Завершених проєктів</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num"><span class="count-target" data-target="98">0</span>%</div>
+              <div class="stat-label">Задоволених клієнтів</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll" aria-hidden="true">
+        <div class="scroll-line"></div>
+        <span>SCROLL</span>
+      </div>
+    </header>
+
+    <!-- SERVICES -->
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-header">
+          <div class="tag">Наші послуги</div>
+          <h2 class="section-title reveal">Повний спектр<br />будівельних робіт</h2>
+          <p class="section-desc reveal">
+            Від фундаменту до фасаду — реалізуємо проєкти будь-якої складності за стандартами якості
+          </p>
+        </div>
+        <div class="services-grid stagger">
+          <div class="service-card">
+            <div class="service-num">01</div>
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24"><path d="M3 21l18 0M9 21V7l-6 4V3l18 0v4l-6-4v14" /></svg>
+            </div>
+            <h3 class="service-name">Будівництво будинків</h3>
+            <p class="service-desc">
+              Приватні будинки, котеджі та резиденції — від проєкту до здачі. Монолітне, цегляне,
+              каркасне будівництво.
+            </p>
+            <div class="service-arrow">
+              <svg viewBox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10" /></svg>
+            </div>
+          </div>
+          <div class="service-card">
+            <div class="service-num">02</div>
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24">
+                <rect x="2" y="3" width="20" height="14" rx="2" />
+                <path d="M8 21h8M12 17v4" />
+              </svg>
+            </div>
+            <h3 class="service-name">Ремонт під ключ</h3>
+            <p class="service-desc">
+              Капітальний та косметичний ремонт квартир і приміщень. Дизайн-проєкт, матеріали,
+              монтаж — всі роботи комплексно.
+            </p>
+            <div class="service-arrow">
+              <svg viewBox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10" /></svg>
+            </div>
+          </div>
+          <div class="service-card">
+            <div class="service-num">03</div>
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24">
+                <rect x="2" y="7" width="20" height="14" rx="2" />
+                <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" />
+              </svg>
+            </div>
+            <h3 class="service-name">Комерційне будівництво</h3>
+            <p class="service-desc">
+              Торговельні центри, офіси, склади та промислові об'єкти. Дотримання БДН та будівельних
+              норм.
+            </p>
+            <div class="service-arrow">
+              <svg viewBox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10" /></svg>
+            </div>
+          </div>
+          <div class="service-card">
+            <div class="service-num">04</div>
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24">
+                <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7" />
+                <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z" />
+              </svg>
+            </div>
+            <h3 class="service-name">Реконструкція об'єктів</h3>
+            <p class="service-desc">
+              Відновлення та модернізація застарілих будівель. Підсилення несучих конструкцій,
+              перепланування, оновлення інфраструктури.
+            </p>
+            <div class="service-arrow">
+              <svg viewBox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10" /></svg>
+            </div>
+          </div>
+          <div class="service-card">
+            <div class="service-num">05</div>
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg>
+            </div>
+            <h3 class="service-name">Фасадні роботи</h3>
+            <p class="service-desc">
+              Утеплення, оздоблення та реновація фасадів. Вентильовані фасади, мокра штукатурка,
+              природний камінь.
+            </p>
+            <div class="service-arrow">
+              <svg viewBox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10" /></svg>
+            </div>
+          </div>
+          <div class="service-card">
+            <div class="service-num">06</div>
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"
+                />
+              </svg>
+            </div>
+            <h3 class="service-name">Інженерні мережі</h3>
+            <p class="service-desc">
+              Проектування та монтаж систем водопостачання, каналізації, опалення, вентиляції та
+              електрики.
+            </p>
+            <div class="service-arrow">
+              <svg viewBox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10" /></svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY US -->
+    <section id="about">
+      <div class="container">
+        <div class="why-grid">
+          <div class="why-visual reveal-left">
+            <img
+              class="why-img-main"
+              src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&q=80&auto=format"
+              alt="Команда будівельників за роботою"
+            />
+            <div class="why-img-badge">
+              <div class="badge-num"><span class="count-target" data-target="15">0</span>+</div>
+              <div class="badge-text">Нагород якості</div>
+            </div>
+          </div>
+          <div class="reveal-right">
+            <div class="tag">Чому обирають нас</div>
+            <h2 class="section-title" style="text-align: left; margin-bottom: 2.5rem">
+              Стандарти якості,<br />що говорять самі за себе
+            </h2>
+            <div class="why-list">
+              <div class="why-item">
+                <div class="why-check">
+                  <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg>
+                </div>
+                <div>
+                  <h3 class="why-item-title">Гарантія якості</h3>
+                  <p class="why-item-desc">
+                    Надаємо офіційну гарантію на всі виконані роботи. Використовуємо сертифіковані
+                    матеріали від перевірених виробників.
+                  </p>
+                </div>
+              </div>
+              <div class="why-item">
+                <div class="why-check">
+                  <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg>
+                </div>
+                <div>
+                  <h3 class="why-item-title">Прозорий кошторис</h3>
+                  <p class="why-item-desc">
+                    Детальна кошторисна документація без прихованих платежів. Ціна фіксується в
+                    договорі й не змінюється.
+                  </p>
+                </div>
+              </div>
+              <div class="why-item">
+                <div class="why-check">
+                  <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg>
+                </div>
+                <div>
+                  <h3 class="why-item-title">Дотримання термінів</h3>
+                  <p class="why-item-desc">
+                    98% проєктів здаємо в строк. Чіткий графік виконання робіт з контрольними
+                    точками та звітністю.
+                  </p>
+                </div>
+              </div>
+              <div class="why-item">
+                <div class="why-check">
+                  <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg>
+                </div>
+                <div>
+                  <h3 class="why-item-title">Повний супровід проєкту</h3>
+                  <p class="why-item-desc">
+                    Персональний менеджер на кожному етапі. Онлайн-звіти, фотозвіт з будівництва
+                    щотижня.
+                  </p>
+                </div>
+              </div>
+              <div class="why-item">
+                <div class="why-check">
+                  <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg>
+                </div>
+                <div>
+                  <h3 class="why-item-title">Сучасні технології</h3>
+                  <p class="why-item-desc">
+                    BIM-проектування, технологія «розумний будинок», енергоефективні рішення та
+                    передові будівельні методи.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="projects" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <div class="tag">Наші проєкти</div>
+          <h2 class="section-title reveal">Реалізовані об'єкти</h2>
+          <p class="section-desc reveal">
+            Кожен проєкт — це втілена мрія клієнта та свідчення нашого досвіду
+          </p>
+        </div>
+        <div class="projects-filter stagger">
+          <button class="filter-btn active">Всі</button>
+          <button class="filter-btn">Будинки</button>
+          <button class="filter-btn">Комерція</button>
+          <button class="filter-btn">Ремонт</button>
+          <button class="filter-btn">Реконструкція</button>
+        </div>
+        <div class="projects-grid stagger">
+          <div class="project-card">
+            <div class="project-img-wrap">
+              <img
+                class="project-img"
+                src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600&q=80&auto=format"
+                alt="Приватний будинок Лісова Садиба"
+              />
+              <div class="project-overlay"></div>
+            </div>
+            <div class="project-body">
+              <div class="project-cat">Будинок</div>
+              <h3 class="project-name">Лісова Садиба</h3>
+              <div class="project-meta">
+                <div class="project-meta-item"><strong>320 м²</strong>Площа</div>
+                <div class="project-meta-item"><strong>8 міс.</strong>Термін</div>
+                <div class="project-meta-item"><strong>від $280к</strong>Вартість</div>
+              </div>
+            </div>
+          </div>
+          <div class="project-card">
+            <div class="project-img-wrap">
+              <img
+                class="project-img"
+                src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&q=80&auto=format"
+                alt="Офісний центр Meridian"
+              />
+              <div class="project-overlay"></div>
+            </div>
+            <div class="project-body">
+              <div class="project-cat">Комерція</div>
+              <h3 class="project-name">Офісний центр Meridian</h3>
+              <div class="project-meta">
+                <div class="project-meta-item"><strong>2 400 м²</strong>Площа</div>
+                <div class="project-meta-item"><strong>14 міс.</strong>Термін</div>
+                <div class="project-meta-item"><strong>від $1.2М</strong>Вартість</div>
+              </div>
+            </div>
+          </div>
+          <div class="project-card">
+            <div class="project-img-wrap">
+              <img
+                class="project-img"
+                src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=600&q=80&auto=format"
+                alt="Котедж Білий Клен"
+              />
+              <div class="project-overlay"></div>
+            </div>
+            <div class="project-body">
+              <div class="project-cat">Будинок</div>
+              <h3 class="project-name">Котедж «Білий Клен»</h3>
+              <div class="project-meta">
+                <div class="project-meta-item"><strong>180 м²</strong>Площа</div>
+                <div class="project-meta-item"><strong>6 міс.</strong>Термін</div>
+                <div class="project-meta-item"><strong>від $165к</strong>Вартість</div>
+              </div>
+            </div>
+          </div>
+          <div class="project-card">
+            <div class="project-img-wrap">
+              <img
+                class="project-img"
+                src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=600&q=80&auto=format"
+                alt="Апартаменти Skyline"
+              />
+              <div class="project-overlay"></div>
+            </div>
+            <div class="project-body">
+              <div class="project-cat">Реконструкція</div>
+              <h3 class="project-name">Апартаменти Skyline</h3>
+              <div class="project-meta">
+                <div class="project-meta-item"><strong>95 м²</strong>Площа</div>
+                <div class="project-meta-item"><strong>3 міс.</strong>Термін</div>
+                <div class="project-meta-item"><strong>від $48к</strong>Вартість</div>
+              </div>
+            </div>
+          </div>
+          <div class="project-card">
+            <div class="project-img-wrap">
+              <img
+                class="project-img"
+                src="https://images.unsplash.com/photo-1560185007-cde436f6a4d0?w=600&q=80&auto=format"
+                alt="Ресторан Veranda"
+              />
+              <div class="project-overlay"></div>
+            </div>
+            <div class="project-body">
+              <div class="project-cat">Ремонт</div>
+              <h3 class="project-name">Ресторан Veranda</h3>
+              <div class="project-meta">
+                <div class="project-meta-item"><strong>450 м²</strong>Площа</div>
+                <div class="project-meta-item"><strong>4 міс.</strong>Термін</div>
+                <div class="project-meta-item"><strong>від $220к</strong>Вартість</div>
+              </div>
+            </div>
+          </div>
+          <div class="project-card">
+            <div class="project-img-wrap">
+              <img
+                class="project-img"
+                src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=600&q=80&auto=format"
+                alt="Вілла Озерна"
+              />
+              <div class="project-overlay"></div>
+            </div>
+            <div class="project-body">
+              <div class="project-cat">Будинок</div>
+              <h3 class="project-name">Вілла «Озерна»</h3>
+              <div class="project-meta">
+                <div class="project-meta-item"><strong>540 м²</strong>Площа</div>
+                <div class="project-meta-item"><strong>12 міс.</strong>Термін</div>
+                <div class="project-meta-item"><strong>від $490к</strong>Вартість</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TIMELINE -->
+    <section id="process">
+      <div class="container">
+        <div class="section-header">
+          <div class="tag">Етапи роботи</div>
+          <h2 class="section-title reveal">Як ми будуємо</h2>
+          <p class="section-desc reveal">Прозорий процес від першого дзвінка до вручення ключів</p>
+        </div>
+        <div class="timeline-list">
+          <div class="timeline-item active reveal">
+            <div class="timeline-dot"><span class="timeline-num">01</span></div>
+            <div class="timeline-content">
+              <h3 class="timeline-title">Безкоштовна консультація</h3>
+              <p class="timeline-desc">
+                Обговорюємо ваші потреби, бажання та бюджет. Виїзд спеціаліста на об'єкт, аналіз
+                ділянки, попередня оцінка вартості — безкоштовно.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"><span class="timeline-num">02</span></div>
+            <div class="timeline-content">
+              <h3 class="timeline-title">Проєктування та дизайн</h3>
+              <p class="timeline-desc">
+                Архітектурний проєкт, конструктивні рішення, дизайн-проєкт інтер'єру. BIM-модель
+                дозволяє побачити результат до початку будівництва.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"><span class="timeline-num">03</span></div>
+            <div class="timeline-content">
+              <h3 class="timeline-title">Кошторис і договір</h3>
+              <p class="timeline-desc">
+                Детальна кошторисна документація з розбивкою по матеріалах і роботах. Фіксована ціна
+                в договорі — без сюрпризів.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"><span class="timeline-num">04</span></div>
+            <div class="timeline-content">
+              <h3 class="timeline-title">Будівництво</h3>
+              <p class="timeline-desc">
+                Власна бригада майстрів, сертифіковані матеріали, щотижневий фотозвіт. Онлайн-доступ
+                до камери на будівельному майданчику.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"><span class="timeline-num">05</span></div>
+            <div class="timeline-content">
+              <h3 class="timeline-title">Контроль якості</h3>
+              <p class="timeline-desc">
+                Незалежна технічна експертиза на кожному ключовому етапі. Перевірка відповідності
+                нормам ДБН та проєктній документації.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"><span class="timeline-num">06</span></div>
+            <div class="timeline-content">
+              <h3 class="timeline-title">Здача об'єкта</h3>
+              <p class="timeline-desc">
+                Передача об'єкта з повним пакетом документів, гарантійним паспортом і сервісним
+                обслуговуванням протягом 2 років.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials">
+      <div class="container">
+        <div class="section-header">
+          <div class="tag">Відгуки клієнтів</div>
+          <h2 class="section-title reveal">Що кажуть ті, хто<br />вже збудував мрію</h2>
+        </div>
+        <div class="testimonials-track stagger">
+          <div class="testi-card">
+            <div class="testi-quote">"</div>
+            <p class="testi-text">
+              Будівництво нашого будинку пройшло точно за графіком. Команда завжди на зв'язку,
+              щотижневі звіти — дійсно вражаюче. Тепер рекомендую всім знайомим.
+            </p>
+            <div class="testi-rating">★★★★★</div>
+            <div class="testi-author">
+              <div
+                style="
+                  width: 44px;
+                  height: 44px;
+                  border-radius: 50%;
+                  background: var(--c-accent) 22;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  font-weight: 700;
+                  font-size: 0.85rem;
+                  color: var(--c-accent);
+                "
+              >
+                ОМ
+              </div>
+              <div>
+                <div class="testi-name">Олексій Мороз</div>
+                <div class="testi-role">Котедж 280 м², Київська обл.</div>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-quote">"</div>
+            <p class="testi-text">
+              Ремонт офісу під ключ — швидко, якісно, без жодного переплати. Кошторис збігся з
+              фінальною сумою до гривні. Дуже цінуємо таку чесність.
+            </p>
+            <div class="testi-rating">★★★★★</div>
+            <div class="testi-author">
+              <div
+                style="
+                  width: 44px;
+                  height: 44px;
+                  border-radius: 50%;
+                  background: var(--c-accent) 22;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  font-weight: 700;
+                  font-size: 0.85rem;
+                  color: var(--c-accent);
+                "
+              >
+                СК
+              </div>
+              <div>
+                <div class="testi-name">Світлана Коваль</div>
+                <div class="testi-role">Офіс 350 м², Київ</div>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-quote">"</div>
+            <p class="testi-text">
+              Реконструкція старого будинку — завдання непросте. Хлопці знайшли технічне рішення,
+              яке заощадило 30% бюджету без втрати якості. Справжні професіонали.
+            </p>
+            <div class="testi-rating">★★★★★</div>
+            <div class="testi-author">
+              <div
+                style="
+                  width: 44px;
+                  height: 44px;
+                  border-radius: 50%;
+                  background: var(--c-accent) 22;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  font-weight: 700;
+                  font-size: 0.85rem;
+                  color: var(--c-accent);
+                "
+              >
+                ВШ
+              </div>
+              <div>
+                <div class="testi-name">Василь Шевченко</div>
+                <div class="testi-role">Реконструкція, Буча</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="container">
+        <div class="section-header">
+          <div class="tag">FAQ</div>
+          <h2 class="section-title reveal">Часті запитання</h2>
+          <p class="section-desc reveal">Відповіді на найпопулярніші питання від наших клієнтів</p>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              Скільки коштує будівництво будинку під ключ?
+              <div class="faq-icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  width="14"
+                  height="14"
+                >
+                  <path d="M12 5v14M5 12h14" />
+                </svg>
+              </div>
+            </button>
+            <div class="faq-a">
+              <div class="faq-a-inner">
+                Вартість залежить від площі, матеріалів та рівня оздоблення. В середньому
+                будівництво «під ключ» обходиться від $600 до $1 200 за м². Безкоштовний кошторис
+                розробляємо після консультації та огляду ділянки — зазвичай це займає 3–5 робочих
+                днів.
+              </div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              Яка гарантія надається на виконані роботи?
+              <div class="faq-icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  width="14"
+                  height="14"
+                >
+                  <path d="M12 5v14M5 12h14" />
+                </svg>
+              </div>
+            </button>
+            <div class="faq-a">
+              <div class="faq-a-inner">
+                Ми надаємо офіційну гарантію на всі виконані роботи строком 2 роки з дати підписання
+                акту здачі-приймання. На несучі конструкції гарантія — 5 років. Усі умови фіксуються
+                в гарантійному паспорті об'єкта.
+              </div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              Як відбувається контроль якості під час будівництва?
+              <div class="faq-icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  width="14"
+                  height="14"
+                >
+                  <path d="M12 5v14M5 12h14" />
+                </svg>
+              </div>
+            </button>
+            <div class="faq-a">
+              <div class="faq-a-inner">
+                На кожному ключовому етапі проводиться технічна інспекція із залученням незалежного
+                технагляду. Клієнт отримує фотозвіт щотижня та має доступ до онлайн-камери на
+                будмайданчику. Всі матеріали проходять вхідний контроль якості.
+              </div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              Чи можна змінити проєкт після початку будівництва?
+              <div class="faq-icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  width="14"
+                  height="14"
+                >
+                  <path d="M12 5v14M5 12h14" />
+                </svg>
+              </div>
+            </button>
+            <div class="faq-a">
+              <div class="faq-a-inner">
+                Зміни можливі до початку будівельних робіт безкоштовно. Після початку — залежить від
+                стадії виконання. Менш суттєві зміни (оздоблення, розподіл приміщень) можна вносити
+                на більш пізніх етапах. Кожна зміна оформлюється додатковою угодою з перерахунком
+                кошторису.
+              </div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              Які матеріали ви використовуєте у будівництві?
+              <div class="faq-icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  width="14"
+                  height="14"
+                >
+                  <path d="M12 5v14M5 12h14" />
+                </svg>
+              </div>
+            </button>
+            <div class="faq-a">
+              <div class="faq-a-inner">
+                Ми працюємо з сертифікованими матеріалами від перевірених постачальників. Клієнт
+                може обрати рівень матеріалів (стандарт, преміум, люкс) або запропонувати власних
+                постачальників. Всі матеріали проходять вхідний контроль якості з оформленням
+                документів.
+              </div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              Як відбувається оплата — є розстрочка?
+              <div class="faq-icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  width="14"
+                  height="14"
+                >
+                  <path d="M12 5v14M5 12h14" />
+                </svg>
+              </div>
+            </button>
+            <div class="faq-a">
+              <div class="faq-a-inner">
+                Оплата поетапна: аванс 20% після підписання договору, далі — за фактично виконані
+                роботи згідно з графіком. Ми не беремо 100% наперед. Також є можливість партнерської
+                програми з банківським кредитуванням.
+              </div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              Чи допомагаєте з отриманням дозволів на будівництво?
+              <div class="faq-icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  width="14"
+                  height="14"
+                >
+                  <path d="M12 5v14M5 12h14" />
+                </svg>
+              </div>
+            </button>
+            <div class="faq-a">
+              <div class="faq-a-inner">
+                Так, надаємо повний супровід у дозвільних процедурах: розробка проєктної
+                документації, подача декларацій, отримання технічних умов та дозволів на підключення
+                комунікацій. Маємо ліцензованих проєктувальників у штаті.
+              </div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              Скільки часу займає побудова будинку 150–200 м²?
+              <div class="faq-icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  width="14"
+                  height="14"
+                >
+                  <path d="M12 5v14M5 12h14" />
+                </svg>
+              </div>
+            </button>
+            <div class="faq-a">
+              <div class="faq-a-inner">
+                Залежно від технології будівництва та рівня оздоблення: каркасний будинок — 4–6
+                місяців, цегляний або монолітний — 8–12 місяців. Точний графік із розбивкою по
+                етапах ви отримаєте після розробки проєкту та підписання договору.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section" id="cta">
+      <div class="container">
+        <div class="cta-inner">
+          <div class="reveal-left">
+            <div class="tag">Почати проєкт</div>
+            <h2 class="cta-title">Готові розпочати будівництво вашої мрії?</h2>
+            <p class="cta-desc">
+              Залиште заявку — наш менеджер зв'яжеться протягом 30 хвилин і безкоштовно
+              проконсультує щодо вашого проєкту.
+            </p>
+            <div style="display: flex; flex-direction: column; gap: 0.75rem; margin-top: 2.5rem">
+              <div
+                style="
+                  display: flex;
+                  align-items: center;
+                  gap: 0.75rem;
+                  font-size: 0.875rem;
+                  color: var(--c-muted);
+                "
+              >
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="var(--c-accent)"
+                  stroke-width="2"
+                >
+                  <path d="M20 6L9 17l-5-5" />
+                </svg>
+                Безкоштовна консультація та кошторис
+              </div>
+              <div
+                style="
+                  display: flex;
+                  align-items: center;
+                  gap: 0.75rem;
+                  font-size: 0.875rem;
+                  color: var(--c-muted);
+                "
+              >
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="var(--c-accent)"
+                  stroke-width="2"
+                >
+                  <path d="M20 6L9 17l-5-5" />
+                </svg>
+                Відповідь протягом 30 хвилин
+              </div>
+              <div
+                style="
+                  display: flex;
+                  align-items: center;
+                  gap: 0.75rem;
+                  font-size: 0.875rem;
+                  color: var(--c-muted);
+                "
+              >
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="var(--c-accent)"
+                  stroke-width="2"
+                >
+                  <path d="M20 6L9 17l-5-5" />
+                </svg>
+                Без спаму та зайвих дзвінків
+              </div>
+            </div>
+          </div>
+          <div class="form-wrap reveal-right">
+            <h3 class="form-title">Залишити заявку</h3>
+            <p class="form-sub">Заповніть форму і ми підберемо оптимальне рішення</p>
+            <div class="form-group">
+              <label class="form-label">Ваше ім'я</label>
+              <input class="form-input" type="text" placeholder="Іван Петренко" />
+            </div>
+            <div class="form-group">
+              <label class="form-label">Телефон</label>
+              <input class="form-input" type="tel" placeholder="+380 00 000 00 00" />
+            </div>
+            <div class="form-group">
+              <label class="form-label">Email</label>
+              <input class="form-input" type="email" placeholder="ivan@example.com" />
+            </div>
+            <div class="form-group">
+              <label class="form-label">Коментар</label>
+              <textarea class="form-input" placeholder="Опишіть ваш проєкт..."></textarea>
+            </div>
+            <button class="form-submit" onclick="handleSubmit(this)">
+              Отримати безкоштовний кошторис →
+            </button>
+            <p class="form-note">
+              Натискаючи кнопку, ви погоджуєтесь з обробкою персональних даних
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="footer-logo">БУДОВА<span class="accent">.</span>PRO</div>
+            <p class="footer-about">
+              Преміальна будівельна компанія з 10-річним досвідом. Будуємо з душею, відповідальністю
+              та любов'ю до деталей.
+            </p>
+            <div class="footer-socials">
+              <a href="#" class="social-link" aria-label="Instagram">
+                <svg viewBox="0 0 24 24">
+                  <rect x="2" y="2" width="20" height="20" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                </svg>
+              </a>
+              <a href="#" class="social-link" aria-label="Facebook">
+                <svg viewBox="0 0 24 24">
+                  <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                </svg>
+              </a>
+              <a href="#" class="social-link" aria-label="Telegram">
+                <svg viewBox="0 0 24 24"><path d="M22 2L11 13M22 2L15 22l-4-9-9-4 20-7z" /></svg>
+              </a>
+              <a href="#" class="social-link" aria-label="YouTube">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"
+                  />
+                  <polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div>
+            <div class="footer-col-title">Послуги</div>
+            <div class="footer-links">
+              <a href="#services">Будівництво будинків</a>
+              <a href="#services">Ремонт під ключ</a>
+              <a href="#services">Комерційне будівництво</a>
+              <a href="#services">Реконструкція</a>
+              <a href="#services">Фасадні роботи</a>
+              <a href="#services">Інженерні мережі</a>
+            </div>
+          </div>
+          <div>
+            <div class="footer-col-title">Компанія</div>
+            <div class="footer-links">
+              <a href="#about">Про нас</a>
+              <a href="#projects">Проєкти</a>
+              <a href="#process">Процес</a>
+              <a href="#faq">FAQ</a>
+              <a href="#">Кар'єра</a>
+              <a href="#">Блог</a>
+            </div>
+          </div>
+          <div>
+            <div class="footer-col-title">Контакти</div>
+            <div class="footer-contact-item">
+              <svg viewBox="0 0 24 24">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              м. Київ, вул. Хрещатик, 1
+            </div>
+            <div class="footer-contact-item">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.77a16 16 0 0 0 6.29 6.29l1.56-1.84a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"
+                />
+              </svg>
+              +38 (044) 123-45-67
+            </div>
+            <div class="footer-contact-item">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+              info@budova.pro
+            </div>
+            <div class="footer-contact-item">
+              <svg viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="10" />
+                <polyline points="12 6 12 12 16 14" />
+              </svg>
+              Пн–Пт: 9:00–18:00
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <div class="footer-copy">© 2026 БУДОВА PRO. Всі права захищені.</div>
+          <div style="display: flex; gap: 1.5rem">
+            <a
+              href="#"
+              style="font-size: 0.8rem; color: var(--c-muted); transition: color 0.3s"
+              onmouseover="this.style.color = 'var(--c-accent)'"
+              onmouseout="this.style.color = 'var(--c-muted)'"
+              >Політика конфіденційності</a
+            >
+            <a
+              href="#"
+              style="font-size: 0.8rem; color: var(--c-muted); transition: color 0.3s"
+              onmouseover="this.style.color = 'var(--c-accent)'"
+              onmouseout="this.style.color = 'var(--c-muted)'"
+              >Умови використання</a
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // NAV SCROLL
+      const navbar = document.getElementById("navbar");
+      window.addEventListener("scroll", () => {
+        navbar.classList.toggle("scrolled", window.scrollY > 60);
+      });
+
+      // MOBILE MENU
+      const hamburger = document.getElementById("hamburger");
+      const mobileMenu = document.getElementById("mobileMenu");
+      const menuClose = document.getElementById("menuClose");
+      hamburger.addEventListener("click", () => mobileMenu.classList.add("open"));
+      menuClose.addEventListener("click", () => mobileMenu.classList.remove("open"));
+      document.querySelectorAll(".mobile-link,.mobile-menu .btn").forEach((el) => {
+        el.addEventListener("click", () => mobileMenu.classList.remove("open"));
+      });
+
+      // SCROLL REVEAL
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("in");
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.15, rootMargin: "0px 0px -40px 0px" }
+      );
+      document
+        .querySelectorAll(".reveal,.reveal-left,.reveal-right,.stagger")
+        .forEach((el) => observer.observe(el));
+
+      // COUNTER ANIMATION
+      function animateCounter(el) {
+        const target = parseInt(el.dataset.target);
+        const duration = 1800;
+        const step = target / (duration / 16);
+        let current = 0;
+        const timer = setInterval(() => {
+          current += step;
+          if (current >= target) {
+            current = target;
+            clearInterval(timer);
+          }
+          el.textContent = Math.floor(current);
+        }, 16);
+      }
+      const counterObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              animateCounter(entry.target);
+              counterObserver.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.5 }
+      );
+      document.querySelectorAll(".count-target").forEach((el) => counterObserver.observe(el));
+
+      // FAQ ACCORDION
+      document.querySelectorAll(".faq-q").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const item = btn.closest(".faq-item");
+          const isOpen = item.classList.contains("open");
+          document.querySelectorAll(".faq-item").forEach((i) => i.classList.remove("open"));
+          if (!isOpen) item.classList.add("open");
+          btn.setAttribute("aria-expanded", !isOpen);
+        });
+      });
+
+      // FILTER BUTTONS
+      document.querySelectorAll(".filter-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll(".filter-btn").forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+        });
+      });
+
+      // FORM SUBMIT
+      function handleSubmit(btn) {
+        const orig = btn.textContent;
+        btn.textContent = "Надсилається...";
+        btn.disabled = true;
+        setTimeout(() => {
+          btn.textContent = "✓ Заявку надіслано!";
+          btn.style.background = "#2a7a4b";
+          setTimeout(() => {
+            btn.textContent = orig;
+            btn.disabled = false;
+            btn.style.background = "";
+          }, 3500);
+        }, 1200);
+      }
+
+      // SMOOTH SCROLL
+      document.querySelectorAll('a[href^="#"]').forEach((a) => {
+        a.addEventListener("click", (e) => {
+          const target = document.querySelector(a.getAttribute("href"));
+          if (target) {
+            e.preventDefault();
+            target.scrollIntoView({ behavior: "smooth", block: "start" });
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
